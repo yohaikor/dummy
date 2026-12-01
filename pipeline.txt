@@ -10,3 +10,5 @@ Deploy the image to Cloud Run.
 # vibe push webhook test
 
 # vibe push plan test
+
+# vibe push dummy test
