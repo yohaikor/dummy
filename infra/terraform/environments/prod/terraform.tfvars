@@ -1,0 +1,5 @@
+project_id = "rentroam"
+region = "us-central1"
+app_name = "dummy"
+repository_id = "dummy"
+environment = "prod"
